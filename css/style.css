@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Cinzel:wght@400..900&display=swap');
+
+#home h2, #features h3, #about h3, #contact h3 {
+    font-family: 'Roboto Slab', serif;
+}
+
+#about p, #contact p {
+    font-family: 'Cinzel', serif;
+}
